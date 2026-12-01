@@ -1,5 +1,5 @@
 // 离线壳：网络优先，断网时回落到缓存，保证装到主屏幕后没网也能打开
-const CACHE = 'story-shell-v2';
+const CACHE = 'story-shell-v3';
 const ASSETS = ['./index.html', './manifest.webmanifest', './icon.png'];
 
 self.addEventListener('install', (e) => {
